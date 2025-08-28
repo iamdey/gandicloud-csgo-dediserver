@@ -4,13 +4,13 @@ services:
     build:
       context: .
       dockerfile: Dockerfile.server-manager
-    restart: always
+    # restart: always
     # ports:
     #   - '3000:3000'
 
   server:
     image: caddy:2.4.6-alpine
-    restart: unless-stopped
+    # restart: unless-stopped
     ports:
       - '80:80'
       - '443:443'

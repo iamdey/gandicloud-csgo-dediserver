@@ -24,11 +24,13 @@ echo \
 sudo apt-get update
 
 
-sudo apt-get uprade
+sudo apt-get upgrade
 sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 
+sudo usermod -aG docker $USER
+
 # Install tools
-sudo apt install curl wget tmux
+sudo apt install curl wget tmux htop
 
 # sudo apt install curl wget file tar bzip2 gzip unzip bsdmainutils python3 util-linux ca-certificates binutils bc jq tmux netcat lib32gcc-s1 lib32stdc++6 libsdl2-2.0-0:i386
 

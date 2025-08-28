@@ -57,6 +57,13 @@ When connected:
 ./start.sh
 ```
 
+## Admin server
+
+```
+rcon_address <IP>:<PORT>
+rcon_password <Password>
+```
+
 ## Release
 
 1. Build docker images

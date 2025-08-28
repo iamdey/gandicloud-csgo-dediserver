@@ -11,7 +11,11 @@ fi
 
 set -ev
 
-scp -p host/* debian@${IP}:/home/debian/
-scp -p config/host.json debian@${IP}:/home/debian/
+# cs2
+# scp -p -r host/* debian@${IP}:/home/debian/
+# scp -p config/host.json debian@${IP}:/home/debian/
 
-ssh debian@${IP} "/home/debian/install-host.sh"
+# mc
+scp -p -r host_mc/* debian@${IP}:/home/debian/
+
+# ssh debian@${IP} "/home/debian/install-host.sh"
