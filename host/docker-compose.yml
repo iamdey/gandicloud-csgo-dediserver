@@ -1,0 +1,23 @@
+version: '3.7'
+services:
+  cs2-dedicated:
+    image: joedwards32/cs2
+    volume:
+      - cs2-data:/home/steam/cs2-dedicated/
+    environment:
+      STEAMUSER: 0xMother # (Steam User for SteamCMD.)
+      STEAMPASS: airwaves;954 # (Password for Steam User.)
+      # STEAMGUARD: ""               # (Optional, Steam Guard key if enabled. Use your most recent Steam Guard key.)
+      CS2_SERVERNAME: 'SM2B·server' # (Set the visible name for your private server)
+      CS2_PORT: 27015 # (CS2 server listen port tcp_udp)
+      CS2_RCONPW: 'airebole' # (RCON password)
+      CS2_PW: 'dauphin' # (CS2 server password)
+      CS2_MAXPLAYERS: 10 # (Max players)
+      CS2_GAMETYPE: 0 # (Game type, see https://developer.valvesoftware.com/wiki/Counter-Strike_2/Dedicated_Servers)
+      CS2_GAMEMODE: 1 # (Game mode, see https://developer.valvesoftware.com/wiki/Counter-Strike_2/Dedicated_Servers)
+      CS2_MAPGROUP: 'mg_active' # (Map pool)
+      CS2_STARTMAP: 'de_inferno' # (Start map)
+      CS2_ADDITIONAL_ARGS: '' # (Optional additional arguments to pass into cs2)
+      CS2_BOT_DIFFICULTY: 3 # (0 - easy, 1 - normal, 2 - hard, 3 - expert)
+      CS2_BOT_QUOTA: 0 # (Number of bots)
+      CS2_BOT_QUOTA_MODE: competitive # (fill, competitive)

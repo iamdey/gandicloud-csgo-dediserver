@@ -48,7 +48,7 @@ openstack server stop CSGO-server
 Connect:
 
 ```bash
-ssh root@${IP}
+ssh debian@${IP}
 ```
 
 When connected:
@@ -56,6 +56,16 @@ When connected:
 ```bash
 ./start.sh
 ```
+
+## Release
+
+1. Build docker images
+
+```
+docker-compose build
+```
+
+2. Push image …
 
 ## TODO
 

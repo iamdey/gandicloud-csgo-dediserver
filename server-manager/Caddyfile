@@ -1,4 +1,4 @@
-localhost:443 {
+{$SVM_HOST:localhost}:443 {
 	reverse_proxy backend:3000
 
 	basicauth {

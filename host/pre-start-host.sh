@@ -2,5 +2,5 @@
 
 set -ev
 
-./csgoserver update-lgsm
-./csgoserver update
+# ./csgoserver update-lgsm
+# ./csgoserver update
